@@ -1,0 +1,225 @@
+{
+  "meta": {
+    "dir": "rtl",
+    "lang": "ar"
+  },
+  "school": "مدرسة رفيق الحريري الثانوية",
+  "course": "التكنولوجيا التعليمية – الصف السادس (2025–2026)",
+  "teacher": {
+    "modeOff": "وضع المعلّم",
+    "modeOn": "وضع المعلّم: مفعّل"
+  },
+  "hero": {
+    "kicker": "EdTech • micro:bit • الصف السادس",
+    "title": "تعلّم التكنولوجيا باستخدام micro:bit",
+    "subtitle": "نفهم كيف تشعر الأجهزة (مدخلات)، وكيف تفكّر (المعالج)، وكيف تنفّذ (مخرجات) عبر مشاريع ممتعة.",
+    "ctaProjects": "عرض المشاريع",
+    "ctaBasics": "ابدأ التعلّم",
+    "stats": [
+      {
+        "num": "7",
+        "label": "مشاريع"
+      },
+      {
+        "num": "3",
+        "label": "لغات"
+      },
+      {
+        "num": "RHHS",
+        "label": "المدرسة"
+      }
+    ],
+    "side": {
+      "title": "هدف اليوم",
+      "heading": "مدخلات → معالج → مخرجات",
+      "text": "نكتب برامج باستخدام البلوكات، المتغيّرات، الشروط، والتواصل عبر الراديو.",
+      "badges": [
+        "Blocks",
+        "Variables",
+        "If / Else",
+        "Radio"
+      ]
+    }
+  },
+  "ipo": {
+    "title": "كيف يعمل micro:bit؟",
+    "subtitle": "نموذج بسيط لفهم أي مشروع.",
+    "items": [
+      {
+        "title": "المدخلات",
+        "text": "بيانات يستقبلها micro:bit (أزرار، حسّاسات).",
+        "teacherTitle": "سؤال",
+        "teacherNote": "اسأل: «ما هي المدخلات؟» قبل البدء بالبرمجة."
+      },
+      {
+        "title": "المعالج",
+        "text": "الدماغ الذي يقرر ماذا يفعل بالمدخلات.",
+        "teacherTitle": "جملة ثابتة",
+        "teacherNote": "كرّر دائمًا: «المعالج يقرر»."
+      },
+      {
+        "title": "المخرجات",
+        "text": "النتيجة/الفعل (LED، أيقونات، رسائل).",
+        "teacherTitle": "توقّع",
+        "teacherNote": "اسأل: «ماذا نتوقع أن يظهر على الـLED؟»"
+      }
+    ],
+    "teacher": {
+      "title": "نصيحة",
+      "text": "اربط كل مشروع بفكرة: مدخلات → معالج → مخرجات حتى يشرح الطلاب الكود بالكلام."
+    }
+  },
+  "blocks": {
+    "title": "بلوكات البرمجة",
+    "subtitle": "أهم البلوكات التي نستخدمها في الصف السادس.",
+    "items": [
+      {
+        "title": "عند البدء",
+        "text": "يعمل مرة واحدة عند تشغيل micro:bit.",
+        "teacherTitle": "تقييم",
+        "teacherNote": "ميّز بين (مرة واحدة) و (يتكرر دائمًا)."
+      },
+      {
+        "title": "دائمًا (Forever)",
+        "text": "يكرر التعليمات باستمرار.",
+        "teacherTitle": "تصحيح",
+        "teacherNote": "إذا الشي عم يتكرر… غالبًا داخل Forever."
+      },
+      {
+        "title": "الأحداث (Events)",
+        "text": "يشغل الكود عند حدوث شيء (زر، هز، شعار).",
+        "teacherTitle": "مهم",
+        "teacherNote": "خلّي الطالب يقول السبب: «عند ضغط A…»"
+      },
+      {
+        "title": "الـLED (Basic)",
+        "text": "يعرض نص/أيقونات/أرقام على الشاشة.",
+        "teacherTitle": "تذكير",
+        "teacherNote": "النص المتحرك يأخذ وقت… خليه قصير."
+      }
+    ]
+  },
+  "variables": {
+    "title": "المتغيّرات",
+    "description": "المتغيّرات هي قيم مسمّاة نخزّنها ويمكن أن تتغير أثناء عمل البرنامج.",
+    "analogyTitle": "تشبيه بسيط",
+    "analogyText": "المتغيّر مثل صندوق: نضع رقمًا بداخله، نغيّره، ثم نقرأه لاحقًا.",
+    "examplesTitle": "أمثلة نستخدمها",
+    "examples": [
+      "steps = 0 عند البداية",
+      "steps = steps + 1 عند الهز",
+      "نزيد نقاط Team A عند ضغط زر A",
+      "RPS يخزّن اختيارًا عشوائيًا (1–3)"
+    ],
+    "teacher": {
+      "title": "خطأ شائع",
+      "text": "بعض الطلاب يعتقدون أن المتغيّر ثابت. أكّد لهم أن المتغيّر يتغير أثناء تشغيل البرنامج."
+    }
+  },
+  "projects": {
+    "title": "مشاريع نفّذناها في الصف",
+    "subtitle": "افتح أي مشروع داخل الموقع.",
+    "items": [
+      {
+        "name": "بارد أم دافئ",
+        "concept": "الحرارة والشروط",
+        "tags": [
+          "حرارة",
+          "If/Else"
+        ],
+        "link": "https://makecode.microbit.org/_b0fasAJFHHH4",
+        "openLabel": "فتح المشروع",
+        "newTabLabel": "تبويب جديد",
+        "teacherTitle": "تركيز",
+        "teacherNote": "خلّي الطلاب يكتبوا الشرط بالكلام قبل البلوكات."
+      },
+      {
+        "name": "إنارة شارع ذكية",
+        "concept": "حسّاس الضوء والتحكم",
+        "tags": [
+          "ضوء",
+          "تلقائي"
+        ],
+        "link": "https://makecode.microbit.org/_A0Cb4pPo1he2",
+        "openLabel": "فتح المشروع",
+        "newTabLabel": "تبويب جديد",
+        "teacherTitle": "توسيع",
+        "teacherNote": "غيّر العتبة من 25 إلى 50 ولاحظ الفرق."
+      },
+      {
+        "name": "عداد خطوات",
+        "concept": "الحركة والمتغيّرات",
+        "tags": [
+          "حركة",
+          "Variables"
+        ],
+        "link": "https://makecode.microbit.org/_98v4pDeCd19x",
+        "openLabel": "فتح المشروع",
+        "newTabLabel": "تبويب جديد",
+        "teacherTitle": "تصحيح",
+        "teacherNote": "إذا العد لا يزيد، تأكد من حدث on shake."
+      },
+      {
+        "name": "حجر–ورقة–مقص",
+        "concept": "عشوائية ومنطق",
+        "tags": [
+          "Random",
+          "Logic"
+        ],
+        "link": "https://makecode.microbit.org/_1C766W9rEgVV",
+        "openLabel": "فتح المشروع",
+        "newTabLabel": "تبويب جديد",
+        "teacherTitle": "شرح العشوائية",
+        "teacherNote": "مثل رمية نرد: كل هزّة اختيار جديد."
+      },
+      {
+        "name": "عداد نقاط",
+        "concept": "أزرار ومتغيّرات متعددة",
+        "tags": [
+          "أزرار",
+          "نقاط"
+        ],
+        "link": "https://makecode.microbit.org/_D3JJmxfzdbLp",
+        "openLabel": "فتح المشروع",
+        "newTabLabel": "تبويب جديد",
+        "teacherTitle": "نشاط",
+        "teacherNote": "استعمله في لعبة صفية: A للفريق A و B للفريق B و A+B للتعادل."
+      },
+      {
+        "name": "تواصل عبر الراديو",
+        "concept": "إرسال واستقبال بدون أسلاك",
+        "tags": [
+          "Radio",
+          "Communication"
+        ],
+        "link": "https://makecode.microbit.org/_C9mY9hFJC8sj",
+        "openLabel": "فتح المشروع",
+        "newTabLabel": "تبويب جديد",
+        "teacherTitle": "مهم",
+        "teacherNote": "كل الأجهزة يجب أن تكون على نفس Radio Group."
+      },
+      {
+        "name": "عرض يتحكم به الراديو",
+        "concept": "أوامر وأيقونات",
+        "tags": [
+          "Radio",
+          "Commands"
+        ],
+        "link": "https://makecode.microbit.org/_AqpRTE5260F0",
+        "openLabel": "فتح المشروع",
+        "newTabLabel": "تبويب جديد",
+        "teacherTitle": "توسيع",
+        "teacherNote": "أضف أمرًا رابعًا لأيقونة جديدة أو لحن قصير."
+      }
+    ],
+    "teacher": {
+      "title": "تسلسل الحصة",
+      "text": "اعرض مرة واحدة → الطلاب يعيدون البناء → عدّل قيمة واحدة (عتبة/أيقونة/رسالة) لإظهار الفهم."
+    }
+  },
+  "footer": {
+    "title": "التكنولوجيا التعليمية – الصف السادس",
+    "text": "مدرسة رفيق الحريري الثانوية • 2025–2026",
+    "backToTop": "العودة للأعلى"
+  }
+}

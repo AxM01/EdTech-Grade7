@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "dir": "ltr",
+    "lang": "en"
+  },
+  "school": "Rafic Hariri High School",
+  "course": "EdTech – Grade 7 (2025–2026)",
+  "teacher": {
+    "modeOff": "Teacher Mode",
+    "modeOn": "Teacher Mode: ON"
+  },
+  "hero": {
+    "kicker": "EdTech • micro:bit • Grade 7",
+    "title": "Sensors, Motors, and Control Systems",
+    "subtitle": "Learning how machines sense the world and control motion safely.",
+    "ctaProjects": "View Projects",
+    "ctaBasics": "Start Learning",
+    "stats": [
+      {
+        "num": "3",
+        "label": "Projects"
+      },
+      {
+        "num": "IR & Motors",
+        "label": "Hardware"
+      },
+      {
+        "num": "RHHS",
+        "label": "School"
+      }
+    ],
+    "side": {
+      "title": "Main Focus",
+      "heading": "Sense → Decide → Move",
+      "text": "Using sensors to control motors and real-world devices.",
+      "badges": [
+        "IR Sensor",
+        "Servo Motor",
+        "Relay",
+        "DC Motor"
+      ]
+    }
+  },
+  "ipo": {
+    "title": "System Thinking",
+    "subtitle": "Every smart system follows the same logic.",
+    "items": [
+      {
+        "title": "IR Sensor",
+        "text": "Detects objects using infrared light.",
+        "teacherTitle": "Digital output",
+        "teacherNote": "IR sensors give only 0 or 1."
+      },
+      {
+        "title": "Processor",
+        "text": "micro:bit decides what action to take.",
+        "teacherTitle": "Decision",
+        "teacherNote": "Decisions happen inside if / else blocks."
+      },
+      {
+        "title": "Actuators",
+        "text": "Motors and relays perform physical actions.",
+        "teacherTitle": "Definition",
+        "teacherNote": "An actuator affects the real world."
+      }
+    ],
+    "teacher": {
+      "title": "Teaching tip",
+      "text": "Always map: Sensor → Logic → Actuator."
+    }
+  },
+  "blocks": {
+    "title": "New Blocks",
+    "subtitle": "Blocks introduced in Grade 7.",
+    "items": [
+      {
+        "title": "Digital Read",
+        "text": "Reads IR sensor value (0 or 1).",
+        "teacherTitle": "Why read?",
+        "teacherNote": "We read because the sensor sends data to us."
+      },
+      {
+        "title": "Servo Write",
+        "text": "Moves servo to a specific angle.",
+        "teacherTitle": "Angle",
+        "teacherNote": "Use a door analogy for angles."
+      },
+      {
+        "title": "Relay Control",
+        "text": "Turns a relay ON or OFF.",
+        "teacherTitle": "Safety",
+        "teacherNote": "Relay protects the micro:bit from high current."
+      }
+    ]
+  },
+  "variables": {
+    "title": "Counting with Variables",
+    "description": "Variables allow systems to remember values.",
+    "analogyTitle": "Analogy",
+    "analogyText": "A counter at a parking entrance.",
+    "examplesTitle": "Examples",
+    "examples": [
+      "cars = 0 at start",
+      "cars = cars + 1 when detected"
+    ],
+    "teacher": {
+      "title": "Common mistake",
+      "text": "Forgetting to reset variables on start."
+    }
+  },
+  "projects": {
+    "title": "Grade 7 Projects",
+    "subtitle": "IR sensors, motors, and relays.",
+    "items": [
+      {
+        "name": "IR Object Detection",
+        "concept": "Detect objects using an infrared sensor",
+        "tags": [
+          "IR Sensor",
+          "Digital Input"
+        ],
+        "link": "https://makecode.microbit.org/_iLMiPPWewagq",
+        "openLabel": "Open Project",
+        "newTabLabel": "New Tab",
+        "teacherTitle": "Key idea",
+        "teacherNote": "Most IR sensors output 0 when an object is detected."
+      },
+      {
+        "name": "Smart Parking Gate",
+        "concept": "IR sensor controls a servo motor gate",
+        "tags": [
+          "IR Sensor",
+          "Servo Motor"
+        ],
+        "link": "https://makecode.microbit.org/_WVCcULLbUP92",
+        "openLabel": "Open Project",
+        "newTabLabel": "New Tab",
+        "teacherTitle": "Motor explanation",
+        "teacherNote": "Servo motors move to precise angles and are safe at low voltage."
+      },
+      {
+        "name": "Motor Control with Relay",
+        "concept": "Safely control a DC motor using a relay",
+        "tags": [
+          "Relay",
+          "DC Motor",
+          "Safety"
+        ],
+        "link": "",
+        "openLabel": "Concept Only",
+        "newTabLabel": "—",
+        "teacherTitle": "Very important",
+        "teacherNote": "Relays isolate the motor power from the micro:bit to avoid damage."
+      }
+    ],
+    "teacher": {
+      "title": "Safety first",
+      "text": "Never connect motors directly to micro:bit pins. Always use relays or drivers."
+    }
+  },
+  "footer": {
+    "title": "EdTech – Grade 7",
+    "text": "Rafic Hariri High School • 2025–2026",
+    "backToTop": "Back to top"
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "meta": {
+    "dir": "ltr",
+    "lang": "fr"
+  },
+  "school": "Rafic Hariri High School",
+  "course": "EdTech – 6e (2025–2026)",
+  "teacher": {
+    "modeOff": "Mode enseignant",
+    "modeOn": "Mode enseignant : ON"
+  },
+  "hero": {
+    "kicker": "EdTech • micro:bit • 6e",
+    "title": "Apprendre la technologie avec micro:bit",
+    "subtitle": "Comprendre comment les ordinateurs sentent (entrée), pensent (processeur) et agissent (sortie) avec des projets amusants.",
+    "ctaProjects": "Voir les projets",
+    "ctaBasics": "Commencer",
+    "stats": [
+      {
+        "num": "7",
+        "label": "Projets"
+      },
+      {
+        "num": "3",
+        "label": "Langues"
+      },
+      {
+        "num": "RHHS",
+        "label": "École"
+      }
+    ],
+    "side": {
+      "title": "Objectif du jour",
+      "heading": "Entrée → Processeur → Sortie",
+      "text": "Nous créons des programmes avec des blocs, des variables, des conditions et la radio.",
+      "badges": [
+        "Blocs",
+        "Variables",
+        "Si / Sinon",
+        "Radio"
+      ]
+    }
+  },
+  "ipo": {
+    "title": "Comment fonctionne micro:bit ?",
+    "subtitle": "Un modèle simple pour comprendre chaque projet.",
+    "items": [
+      {
+        "title": "Entrée",
+        "text": "Données reçues (boutons, capteurs).",
+        "teacherTitle": "Question",
+        "teacherNote": "Demander : « Quelle est l’entrée ? » avant de coder."
+      },
+      {
+        "title": "Processeur",
+        "text": "Le cerveau qui décide quoi faire.",
+        "teacherTitle": "Phrase clé",
+        "teacherNote": "Répéter : « Le processeur décide. »"
+      },
+      {
+        "title": "Sortie",
+        "text": "Résultat (LED, icônes, messages).",
+        "teacherTitle": "Vérification",
+        "teacherNote": "Demander : « Que va-t-on voir sur les LED ? »"
+      }
+    ],
+    "teacher": {
+      "title": "Conseil",
+      "text": "Présenter chaque projet comme Entrée → Processeur → Sortie pour que les élèves expliquent leur code."
+    }
+  },
+  "blocks": {
+    "title": "Blocs de programmation",
+    "subtitle": "Les blocs essentiels en 6e.",
+    "items": [
+      {
+        "title": "Au démarrage",
+        "text": "S’exécute une seule fois au début.",
+        "teacherTitle": "Évaluation",
+        "teacherNote": "Une fois vs toujours (Forever)."
+      },
+      {
+        "title": "Toujours (Forever)",
+        "text": "Répète les instructions en continu.",
+        "teacherTitle": "Débogage",
+        "teacherNote": "Si ça se répète, vérifier Forever."
+      },
+      {
+        "title": "Événements",
+        "text": "Déclenche le code (bouton, secouer, logo).",
+        "teacherTitle": "Astuce",
+        "teacherNote": "Faire dire le déclencheur : « Quand A est pressé… »"
+      },
+      {
+        "title": "LED (Basic)",
+        "text": "Affiche du texte, des icônes et des nombres.",
+        "teacherTitle": "Rappel",
+        "teacherNote": "Le texte défile : garder les messages courts."
+      }
+    ]
+  },
+  "variables": {
+    "title": "Variables",
+    "description": "Les variables stockent des nombres ou des mots et peuvent changer.",
+    "analogyTitle": "Analogie simple",
+    "analogyText": "Une variable est comme une boîte : on met un nombre, on le change, puis on le relit.",
+    "examplesTitle": "Exemples",
+    "examples": [
+      "steps = 0 au début",
+      "steps = steps + 1 quand on secoue",
+      "Score de l’équipe A augmente avec le bouton A",
+      "RPS stocke un choix aléatoire (1–3)"
+    ],
+    "teacher": {
+      "title": "Erreur fréquente",
+      "text": "Certains élèves pensent qu’une variable est fixe. Insister : une variable peut changer pendant l’exécution."
+    }
+  },
+  "projects": {
+    "title": "Projets réalisés en classe",
+    "subtitle": "Ouvrez un projet dans le site.",
+    "items": [
+      {
+        "name": "Chaud ou froid",
+        "concept": "Température & conditions",
+        "tags": [
+          "Température",
+          "Si/Sinon"
+        ],
+        "link": "https://makecode.microbit.org/_b0fasAJFHHH4",
+        "openLabel": "Ouvrir",
+        "newTabLabel": "Nouvel onglet",
+        "teacherTitle": "Focus",
+        "teacherNote": "Écrire la condition en mots avant les blocs."
+      },
+      {
+        "name": "Lampadaire intelligent",
+        "concept": "Automatisation avec lumière",
+        "tags": [
+          "Lumière",
+          "Auto"
+        ],
+        "link": "https://makecode.microbit.org/_A0Cb4pPo1he2",
+        "openLabel": "Ouvrir",
+        "newTabLabel": "Nouvel onglet",
+        "teacherTitle": "Extension",
+        "teacherNote": "Changer le seuil (25 → 50) et observer."
+      },
+      {
+        "name": "Compteur de pas",
+        "concept": "Mouvement & variables",
+        "tags": [
+          "Mouvement",
+          "Variables"
+        ],
+        "link": "https://makecode.microbit.org/_98v4pDeCd19x",
+        "openLabel": "Ouvrir",
+        "newTabLabel": "Nouvel onglet",
+        "teacherTitle": "Débogage",
+        "teacherNote": "Vérifier l’événement « on shake »."
+      },
+      {
+        "name": "Pierre–Feuille–Ciseaux",
+        "concept": "Aléatoire & logique",
+        "tags": [
+          "Aléatoire",
+          "Logique"
+        ],
+        "link": "https://makecode.microbit.org/_1C766W9rEgVV",
+        "openLabel": "Ouvrir",
+        "newTabLabel": "Nouvel onglet",
+        "teacherTitle": "Expliquer l’aléatoire",
+        "teacherNote": "Comme un dé : chaque secousse donne un choix."
+      },
+      {
+        "name": "Compteur de score",
+        "concept": "Boutons & variables",
+        "tags": [
+          "Boutons",
+          "Scores"
+        ],
+        "link": "https://makecode.microbit.org/_D3JJmxfzdbLp",
+        "openLabel": "Ouvrir",
+        "newTabLabel": "Nouvel onglet",
+        "teacherTitle": "Jeu",
+        "teacherNote": "A = équipe A, B = équipe B, A+B = égalités."
+      },
+      {
+        "name": "Communication radio",
+        "concept": "Sans fil : nombre & texte",
+        "tags": [
+          "Radio",
+          "Communication"
+        ],
+        "link": "https://makecode.microbit.org/_C9mY9hFJC8sj",
+        "openLabel": "Ouvrir",
+        "newTabLabel": "Nouvel onglet",
+        "teacherTitle": "Important",
+        "teacherNote": "Même groupe radio pour tous."
+      },
+      {
+        "name": "Affichage contrôlé par radio",
+        "concept": "Commandes & icônes",
+        "tags": [
+          "Radio",
+          "Commandes"
+        ],
+        "link": "https://makecode.microbit.org/_AqpRTE5260F0",
+        "openLabel": "Ouvrir",
+        "newTabLabel": "Nouvel onglet",
+        "teacherTitle": "Extension",
+        "teacherNote": "Ajouter une 4e commande (icône ou mélodie)."
+      }
+    ],
+    "teacher": {
+      "title": "Déroulement",
+      "text": "Montrer une fois → élèves reconstruisent → modifier un paramètre pour prouver la compréhension."
+    }
+  },
+  "footer": {
+    "title": "EdTech – 6e",
+    "text": "Rafic Hariri High School • 2025–2026",
+    "backToTop": "Haut de page"
+  }
+}

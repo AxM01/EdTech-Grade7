@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EdTech – Grade 6 | RHHS</title>
+  <meta name="description" content="EdTech Grade 6 micro:bit guide – Rafic Hariri High School" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <!-- Top Bar -->
+  <header class="topbar">
+    <div class="brand">
+      <img src="assets/images/rhhs-logo.png" alt="RHHS Logo" class="logo" />
+      <div class="brand-text">
+        <h1 id="school-name">Rafic Hariri High School</h1>
+        <p id="course-name">EdTech – Grade 6 (2025–2026)</p>
+      </div>
+    </div>
+
+    <nav class="top-actions" aria-label="Top actions">
+      <button id="theme-toggle" class="pill ghost">🌙 / ☀️</button>
+      <div class="lang-switch" role="group" aria-label="Language switch">
+        <button class="pill active" data-lang="en" aria-pressed="true">EN</button>
+        <button class="pill" data-lang="fr" aria-pressed="false">FR</button>
+        <button class="pill" data-lang="ar" aria-pressed="false">AR</button>
+      </div>
+
+      <div class="divider" aria-hidden="true"></div>
+
+      <button id="teacher-toggle" class="pill ghost" type="button">
+        <span class="pill-dot" aria-hidden="true"></span>
+        <span id="teacher-toggle-label">Teacher Mode</span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <main class="wrap">
+    <section class="hero reveal">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="kicker" id="hero-kicker">EdTech • micro:bit • Grade 6</div>
+          <h2 id="hero-title">Learning Technology with micro:bit</h2>
+          <p id="hero-subtitle">Understand how computers sense (input), think (processor), and act (output) through fun projects.</p>
+
+          <div class="cta-row">
+            <a class="btn primary" href="#projects" id="cta-projects">View Projects</a>
+            <a class="btn" href="#basics" id="cta-basics">Start Learning</a>
+          </div>
+
+          <div class="mini-stats">
+            <div class="stat">
+              <div class="stat-num" id="stat-1-num">7</div>
+              <div class="stat-label" id="stat-1-label">Projects</div>
+            </div>
+            <div class="stat">
+              <div class="stat-num" id="stat-2-num">3</div>
+              <div class="stat-label" id="stat-2-label">Languages</div>
+            </div>
+            <div class="stat">
+              <div class="stat-num" id="stat-3-num">RHHS</div>
+              <div class="stat-label" id="stat-3-label">School</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card reveal">
+          <div class="hero-card-inner">
+            <div class="chip" id="hero-side-title">Today’s Focus</div>
+            <h3 id="hero-side-heading">Input → Processor → Output</h3>
+            <p id="hero-side-text">We will build programs using blocks, variables, conditions, and simple radio communication.</p>
+            <div class="hero-badges" id="hero-badges">
+              <span class="badge">Blocks</span>
+              <span class="badge">Variables</span>
+              <span class="badge">If / Else</span>
+              <span class="badge">Radio</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-glow" aria-hidden="true"></div>
+    </section>
+
+    <!-- Basics -->
+    <section class="section" id="basics">
+      <div class="section-head reveal">
+        <h3 id="ipo-title">How does micro:bit work?</h3>
+        <p class="muted" id="ipo-subtitle">A simple model to understand every project.</p>
+      </div>
+
+      <div class="cards cards-3" id="ipo-cards"></div>
+
+      <div class="teacher-notes reveal" data-teacher-only="true">
+        <div class="tn-head">
+          <span class="tn-badge">Teacher Notes</span>
+          <h4 id="ipo-teacher-title">Teaching tip</h4>
+        </div>
+        <p id="ipo-teacher-text"></p>
+      </div>
+    </section>
+
+    <!-- Blocks -->
+    <section class="section">
+      <div class="section-head reveal">
+        <h3 id="blocks-title">Programming Blocks</h3>
+        <p class="muted" id="blocks-subtitle">The most important blocks we use in Grade 6.</p>
+      </div>
+      <div class="cards" id="blocks-cards"></div>
+    </section>
+
+    <!-- Variables -->
+    <section class="section">
+      <div class="section-head reveal">
+        <h3 id="variables-title">Variables</h3>
+        <p class="muted" id="variables-description">Variables store numbers or words and can change during a program.</p>
+      </div>
+
+      <div class="split reveal">
+        <div class="panel">
+          <h4 id="variables-analogy-title">Simple analogy</h4>
+          <p id="variables-analogy-text">A variable is like a box. You can put a number inside, change it, and read it later.</p>
+        </div>
+        <div class="panel">
+          <h4 id="variables-examples-title">Examples we use</h4>
+          <ul class="list" id="variables-examples-list"></ul>
+        </div>
+      </div>
+
+      <div class="teacher-notes reveal" data-teacher-only="true">
+        <div class="tn-head">
+          <span class="tn-badge">Teacher Notes</span>
+          <h4 id="variables-teacher-title">Common misconception</h4>
+        </div>
+        <p id="variables-teacher-text"></p>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    
+    <!-- Gallery -->
+    <section class="section">
+      <div class="section-head reveal">
+        <h3>Learning in Action</h3>
+        <p class="muted">Moments from class activities and projects.</p>
+      </div>
+      <div class="cards">
+        <div class="card"><img src="assets/images/sample1.jpeg" alt="Class activity" style="width:100%;border-radius:12px"></div>
+        <div class="card"><img src="assets/images/sample2.jpg" alt="Students coding" style="width:100%;border-radius:12px"></div>
+        <div class="card"><img src="assets/images/sample3.jpg" alt="micro:bit project" style="width:100%;border-radius:12px"></div>
+      </div>
+    </section>
+
+<section class="section" id="projects">
+      <div class="section-head reveal">
+        <h3 id="projects-title">Projects done in class</h3>
+        <p class="muted" id="projects-subtitle">Open any project inside the website.</p>
+      </div>
+
+      <div class="projects" id="projects-list"></div>
+
+      <div class="teacher-notes reveal" data-teacher-only="true">
+        <div class="tn-head">
+          <span class="tn-badge">Teacher Notes</span>
+          <h4 id="projects-teacher-title">Classroom flow</h4>
+        </div>
+        <p id="projects-teacher-text"></p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer reveal">
+      <div class="footer-card">
+        <div>
+          <h4 id="footer-title">EdTech – Grade 6</h4>
+          <p class="muted" id="footer-text">Rafic Hariri High School • 2025–2026</p>
+        </div>
+        <div class="footer-actions">
+          <a class="btn" href="#basics" id="footer-back">Back to top</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- MakeCode Modal -->
+  <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-label="Project viewer">
+    <div class="modal-backdrop" data-close="true"></div>
+    <div class="modal-panel" role="document">
+      <div class="modal-head">
+        <div class="modal-title">
+          <h4 id="modal-title">Project</h4>
+          <p class="muted" id="modal-subtitle">MakeCode</p>
+        </div>
+        <button class="icon-btn" id="modal-close" aria-label="Close">
+          ✕
+        </button>
+      </div>
+      <div class="modal-body">
+        <iframe id="modal-iframe" title="MakeCode project" loading="lazy"></iframe>
+      </div>
+      <div class="modal-foot">
+        <a class="btn" id="modal-open-new" target="_blank" rel="noopener">Open in new tab</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
